@@ -15,7 +15,7 @@ With only **0.6B parameters (`1,136.9 MiB` / `1.19 GB` decimal in BF16)**, Elanu
 
 All scores below are measured on the locked `HK-Bench v2 (AMEND1)` test split with identical evaluation code and splits, applying each model's official prompting protocol (identical Harrier/Qwen3 asymmetric query instructions for `harrier-oss-v1-0.6b`, `Qwen3-Embedding-4B`, and `Elanus-1`; no instruction prefix for symmetric `BAAI/bge-m3`).
 
-**Single-shot evaluation protocol**: The frozen test split was evaluated earlier (Nov 21, 2026) for the static baselines (`BAAI/bge-m3`, `microsoft/harrier-oss-v1-0.6b`, `Qwen/Qwen3-Embedding-4B`) and an earlier candidate; `Elanus-1` itself was tuned and selected strictly on `*_dev` and evaluated **once (single-shot per candidate checkpoint)** on the frozen test split on Dec 25, 2026. Full per-task receipts are archived in `koelony/hk-embed` (`out/RESULTS_ELANUS1_GATE4_20261225.json` and `out/REPORT_ELANUS1_GATE4_20261225.md`).
+**Single-shot evaluation protocol**: The frozen test split was evaluated earlier (Nov 21, 2026) for the static baselines (`BAAI/bge-m3`, `microsoft/harrier-oss-v1-0.6b`, `Qwen/Qwen3-Embedding-4B`) and an earlier candidate; `Elanus-1` itself was tuned and selected strictly on `*_dev` and evaluated **once (single-shot per candidate checkpoint)** on the frozen test split on Dec 25, 2026. Full per-task results are in [`benchmarks/`](benchmarks/): the [report](benchmarks/REPORT_ELANUS1_GATE4_20261225.md) and the [JSON file](benchmarks/RESULTS_ELANUS1_GATE4_20261225.json).
 
 Bold marks the highest-scoring model in each column.
 
